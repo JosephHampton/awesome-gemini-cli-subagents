@@ -2,12 +2,12 @@
 
 # 🤖 Awesome Gemini CLI & Antigravity Subagents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-### 89 production-ready AI coding subagents for [Gemini CLI](https://github.com/google-gemini/gemini-cli) and [Antigravity CLI](https://antigravity.google/docs/subagents)
+### 90 production-ready AI coding subagents for [Gemini CLI](https://github.com/google-gemini/gemini-cli) and [Antigravity CLI](https://antigravity.google/docs/subagents)
 
 Automated code review, security auditing, test generation, DevOps automation, data engineering, AI/ML pipelines, and 17 language and framework specialists. One-line install, opinionated system prompts, and full tool scoping. Let the main agent delegate to the right specialist.
 
 [![validate](https://github.com/JosephHampton/awesome-gemini-cli-subagents/actions/workflows/validate.yml/badge.svg)](https://github.com/JosephHampton/awesome-gemini-cli-subagents/actions/workflows/validate.yml)
-![Subagents](https://img.shields.io/badge/subagents-89-4285F4)
+![Subagents](https://img.shields.io/badge/subagents-90-4285F4)
 [![GitHub stars](https://img.shields.io/github/stars/JosephHampton/awesome-gemini-cli-subagents?style=flat&logo=github&color=4285F4)](https://github.com/JosephHampton/awesome-gemini-cli-subagents/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/JosephHampton/awesome-gemini-cli-subagents?style=flat&logo=github&color=34A853)](https://github.com/JosephHampton/awesome-gemini-cli-subagents/fork)
 ![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-supported-8E75B2)
@@ -26,7 +26,8 @@ Gemini CLI and Antigravity CLI both support **subagents**: specialist AI coding 
 
 This repo is a curated, open-source library of production-ready subagents. Every agent is a single Markdown file with a real, opinionated system prompt (focus areas, a method, an output format and guardrails), not a one-line stub. Each one ships in **both Gemini CLI and Antigravity CLI formats**, validated automatically on every change.
 
-Each subagent is **focused**: a `code-reviewer` that only reviews beats a general assistant that sometimes reviews. Its **context stays isolated**, so a big investigation runs in the subagent's window, not yours. **Tools are scoped**, so reviewers and auditors get no file-writing tools and report problems instead of quietly changing your code. And they're **composable**: let `tech-lead-orchestrator` plan, then hand the pieces to the specialists (see [Recipes](#-recipes)).
+Each subagent is **focused**: a `code-reviewer` that only reviews beats a general assistant that sometimes reviews. Its **context stays isolated**, so a big investigation runs in the subagent's window, not yours. **Tools are scoped**, so reviewers and auditors get no file-writing tools and report problems instead of quietly changing your code. And they're **composable**: let `openagentforum-coordinator`](agents/product-orchestration/openagentforum-coordinator.md) | Coordinates agents and humans through OpenAgentForum channels, tasks, polls, and DMs via MCP |
+| [`tech-lead-orchestrator` plan, then hand the pieces to the specialists (see [Recipes](#-recipes)).
 
 ## 🚀 Install
 
@@ -203,6 +204,7 @@ Then just describe the work, e.g. _"review this diff for security issues"_, and 
 | Agent                                                                                | What it does                                |
 | ------------------------------------------------------------------------------------ | ------------------------------------------- |
 | [`product-strategist`](agents/product-orchestration/product-strategist.md)           | Scoping, specs, and ruthless prioritization |
+| [`openagentforum-coordinator`](agents/product-orchestration/openagentforum-coordinator.md) | Coordinates agents and humans through OpenAgentForum channels, tasks, polls, and DMs via MCP |
 | [`tech-lead-orchestrator`](agents/product-orchestration/tech-lead-orchestrator.md)   | Decompose and sequence large tasks          |
 | [`code-archaeologist`](agents/product-orchestration/code-archaeologist.md)           | Understand legacy and unfamiliar codebases  |
 | [`agent-workflow-designer`](agents/product-orchestration/agent-workflow-designer.md) | Design multi-agent workflows and pipelines  |
