@@ -79,7 +79,7 @@ done < <(find "$SRC" -type f -name '*.md' -print0 | sort -z)
 cat > "$PLUGIN/plugin.json" <<'JSON'
 {
   "name": "awesome-subagents",
-  "description": "89 production-ready AI coding subagents: automated code review, security auditing, test generation, DevOps, data and AI pipelines, and 17 language and framework specialists."
+  "description": "90 production-ready AI coding subagents: automated code review, security auditing, test generation, DevOps, data and AI pipelines, and 17 language and framework specialists."
 }
 JSON
 
