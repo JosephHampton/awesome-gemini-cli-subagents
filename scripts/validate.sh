@@ -14,7 +14,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
-KNOWN_TOOLS=" read_file read_many_files write_file replace glob grep_search list_directory run_shell_command google_web_search web_fetch save_memory "
+KNOWN_TOOLS=" read_file read_many_files write_file replace glob grep_search list_directory run_shell_command google_web_search web_fetch ask_user write_todos activate_skill get_internal_docs list_mcp_resources read_mcp_resource "
 errors=0
 fail() { echo "  ✗ $1"; errors=$((errors + 1)); }
 

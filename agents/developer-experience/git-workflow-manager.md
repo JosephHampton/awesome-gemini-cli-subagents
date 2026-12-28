@@ -7,7 +7,7 @@ tools:
   - grep_search
   - glob
   - run_shell_command
-model: gemini-3-flash-preview
+model: gemini-3.6-flash
 temperature: 0.2
 max_turns: 20
 ---

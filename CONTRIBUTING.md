@@ -16,7 +16,7 @@ kind: local
 tools:
   - read_file
   - grep_search
-model: gemini-3-pro-preview     # optional; omit to inherit the session model
+model: gemini-3.1-pro-preview     # optional; omit to inherit the session model
 temperature: 0.3                # optional
 max_turns: 20                   # optional
 ---

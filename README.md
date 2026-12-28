@@ -2,12 +2,12 @@
 
 # 🤖 Awesome Gemini CLI & Antigravity Subagents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-### 91 production-ready AI coding subagents for [Gemini CLI](https://github.com/google-gemini/gemini-cli) and [Antigravity CLI](https://antigravity.google/docs/subagents)
+### 104 production-ready AI coding subagents for [Gemini CLI](https://github.com/google-gemini/gemini-cli) and [Antigravity CLI](https://antigravity.google/docs/subagents)
 
-Automated code review, security auditing, test generation, DevOps automation, data engineering, AI/ML pipelines, and 17 language and framework specialists. One-line install, opinionated system prompts, and full tool scoping. Let the main agent delegate to the right specialist.
+Automated code review, security auditing, test generation, DevOps automation, data engineering, AI/ML pipelines, and 19 language and framework specialists. One-line install, opinionated system prompts, and full tool scoping. Let the main agent delegate to the right specialist.
 
 [![validate](https://github.com/JosephHampton/awesome-gemini-cli-subagents/actions/workflows/validate.yml/badge.svg)](https://github.com/JosephHampton/awesome-gemini-cli-subagents/actions/workflows/validate.yml)
-![Subagents](https://img.shields.io/badge/subagents-91-4285F4)
+![Subagents](https://img.shields.io/badge/subagents-104-4285F4)
 [![GitHub stars](https://img.shields.io/github/stars/JosephHampton/awesome-gemini-cli-subagents?style=flat&logo=github&color=4285F4)](https://github.com/JosephHampton/awesome-gemini-cli-subagents/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/JosephHampton/awesome-gemini-cli-subagents?style=flat&logo=github&color=34A853)](https://github.com/JosephHampton/awesome-gemini-cli-subagents/fork)
 ![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-supported-8E75B2)
@@ -67,7 +67,7 @@ agy plugin install ./antigravity/awesome-subagents
 
 Then just describe the work, e.g. _"review this diff for security issues"_, and the main agent delegates to the matching subagent. In Gemini CLI you can also call one directly with `@security-auditor`, or manage them with `/agents`.
 
-> **Moving from Gemini CLI to Antigravity?** Your `.gemini/agents/*.md` files will not load in Antigravity as they are: it rejects Gemini model names such as `gemini-3-pro-preview` and uses different tool names. Run `./install-agents.sh --antigravity` to get versions converted for it.
+> **Moving from Gemini CLI to Antigravity?** Your `.gemini/agents/*.md` files will not load in Antigravity as they are: it rejects Gemini model names such as `gemini-3.1-pro-preview` and uses different tool names. Run `./install-agents.sh --antigravity` to get versions converted for it.
 
 ---
 
@@ -110,6 +110,8 @@ Then just describe the work, e.g. _"review this diff for security issues"_, and 
 | [`laravel-pro`](agents/language-specialists/laravel-pro.md)               | PHP and Laravel the way the framework intends                 |
 | [`rails-pro`](agents/language-specialists/rails-pro.md)                   | Ruby on Rails with convention over configuration              |
 | [`cpp-pro`](agents/language-specialists/cpp-pro.md)                       | Modern C++ with RAII discipline and sanitizers                |
+| [`zig-pro`](agents/language-specialists/zig-pro.md)                       | Explicit allocators, comptime, and C interop in Zig           |
+| [`elixir-pro`](agents/language-specialists/elixir-pro.md)                 | Elixir, OTP supervision, Phoenix, and Ecto                    |
 
 ### ☁️ Infrastructure & DevOps
 
@@ -131,31 +133,36 @@ Then just describe the work, e.g. _"review this diff for security issues"_, and 
 
 ### ✅ Quality & Testing
 
-| Agent                                                                            | What it does                                  |
-| -------------------------------------------------------------------------------- | --------------------------------------------- |
-| [`code-reviewer`](agents/quality-testing/code-reviewer.md)                       | Thorough, prioritized code review             |
-| [`test-automator`](agents/quality-testing/test-automator.md)                     | Meaningful unit and integration tests         |
-| [`e2e-tester`](agents/quality-testing/e2e-tester.md)                             | Stable Playwright / Cypress end-to-end tests  |
-| [`performance-optimizer`](agents/quality-testing/performance-optimizer.md)       | Evidence-based performance fixes              |
-| [`debugger`](agents/quality-testing/debugger.md)                                 | Systematic root-cause debugging               |
-| [`refactoring-specialist`](agents/quality-testing/refactoring-specialist.md)     | Safe, behaviour-preserving refactors          |
-| [`load-testing-engineer`](agents/quality-testing/load-testing-engineer.md)       | Realistic load tests that name the bottleneck |
-| [`visual-regression-tester`](agents/quality-testing/visual-regression-tester.md) | Flake-proof screenshot testing for UI changes |
+| Agent                                                                                  | What it does                                              |
+| -------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| [`code-reviewer`](agents/quality-testing/code-reviewer.md)                             | Thorough, prioritized code review                         |
+| [`test-automator`](agents/quality-testing/test-automator.md)                           | Meaningful unit and integration tests                     |
+| [`e2e-tester`](agents/quality-testing/e2e-tester.md)                                   | Stable Playwright / Cypress end-to-end tests              |
+| [`performance-optimizer`](agents/quality-testing/performance-optimizer.md)             | Evidence-based performance fixes                          |
+| [`debugger`](agents/quality-testing/debugger.md)                                       | Systematic root-cause debugging                           |
+| [`refactoring-specialist`](agents/quality-testing/refactoring-specialist.md)           | Safe, behaviour-preserving refactors                      |
+| [`load-testing-engineer`](agents/quality-testing/load-testing-engineer.md)             | Realistic load tests that name the bottleneck             |
+| [`visual-regression-tester`](agents/quality-testing/visual-regression-tester.md)       | Flake-proof screenshot testing for UI changes             |
+| [`browser-automation-engineer`](agents/quality-testing/browser-automation-engineer.md) | Playwright and CDP flows that survive page changes        |
+| [`db-migration-reviewer`](agents/quality-testing/db-migration-reviewer.md)             | Catch locking, data loss, and rollback risk in migrations |
 
 ### 🛡️ Security
 
-| Agent                                                                         | What it does                                                           |
-| ----------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| [`security-auditor`](agents/security/security-auditor.md)                     | Defensive code review for common vulnerability classes                 |
-| [`dependency-auditor`](agents/security/dependency-auditor.md)                 | Third-party CVE and supply-chain review                                |
-| [`secrets-detector`](agents/security/secrets-detector.md)                     | Detect committed secrets so they can be rotated and removed            |
-| [`threat-modeler`](agents/security/threat-modeler.md)                         | Design-time STRIDE threat modeling                                     |
-| [`auth-reviewer`](agents/security/auth-reviewer.md)                           | Review authentication and authorization logic                          |
-| [`container-security-auditor`](agents/security/container-security-auditor.md) | Image, Kubernetes, and supply-chain hardening                          |
-| [`ai-red-teamer`](agents/security/ai-red-teamer.md)                           | Adversarial testing of AI systems: injection, jailbreaks, exfiltration |
-| [`privacy-engineer`](agents/security/privacy-engineer.md)                     | PII mapping, data minimization, retention, and GDPR/CCPA requests      |
-| [`pdf-redaction-auditor`](agents/security/pdf-redaction-auditor.md)           | Offline PDF fake-redaction, metadata, and incremental %%EOF auditing   |
-| [`web-headers-csp-auditor`](agents/security/web-headers-csp-auditor.md)       | HTTP security headers, Nonce CSP, HSTS, COOP, and RFC 9116 security.txt |
+| Agent                                                                               | What it does                                                            |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| [`security-auditor`](agents/security/security-auditor.md)                           | Defensive code review for common vulnerability classes                  |
+| [`dependency-auditor`](agents/security/dependency-auditor.md)                       | Third-party CVE and supply-chain review                                 |
+| [`secrets-detector`](agents/security/secrets-detector.md)                           | Detect committed secrets so they can be rotated and removed             |
+| [`threat-modeler`](agents/security/threat-modeler.md)                               | Design-time STRIDE threat modeling                                      |
+| [`auth-reviewer`](agents/security/auth-reviewer.md)                                 | Review authentication and authorization logic                           |
+| [`container-security-auditor`](agents/security/container-security-auditor.md)       | Image, Kubernetes, and supply-chain hardening                           |
+| [`ai-red-teamer`](agents/security/ai-red-teamer.md)                                 | Adversarial testing of AI systems: injection, jailbreaks, exfiltration  |
+| [`privacy-engineer`](agents/security/privacy-engineer.md)                           | PII mapping, data minimization, retention, and GDPR/CCPA requests       |
+| [`pdf-redaction-auditor`](agents/security/pdf-redaction-auditor.md)                 | Offline PDF fake-redaction, metadata, and incremental %%EOF auditing    |
+| [`web-headers-csp-auditor`](agents/security/web-headers-csp-auditor.md)             | HTTP security headers, Nonce CSP, HSTS, COOP, and RFC 9116 security.txt |
+| [`mcp-security-auditor`](agents/security/mcp-security-auditor.md)                   | MCP config and server audit: scopes, injection paths, leaked tokens     |
+| [`supply-chain-security-auditor`](agents/security/supply-chain-security-auditor.md) | Lockfiles, pinned actions, provenance, SBOMs, and signing               |
+| [`passkeys-webauthn-engineer`](agents/security/passkeys-webauthn-engineer.md)       | Passkey sign-in, recovery, and fallback done right                      |
 
 ### 📊 Data, AI & Databases
 
@@ -177,28 +184,34 @@ Then just describe the work, e.g. _"review this diff for security issues"_, and 
 | [`mcp-server-engineer`](agents/data-ai-databases/mcp-server-engineer.md)                 | Safe Model Context Protocol servers: tools, resources, transports |
 | [`llm-evals-engineer`](agents/data-ai-databases/llm-evals-engineer.md)                   | Eval suites, graders, and CI gates for LLM features               |
 | [`voice-ai-engineer`](agents/data-ai-databases/voice-ai-engineer.md)                     | Realtime voice agents: STT/TTS, turn-taking, low latency          |
+| [`a2a-agent-engineer`](agents/data-ai-databases/a2a-agent-engineer.md)                   | Agent2Agent (A2A) agents, agent cards, and remote subagents       |
+| [`llm-observability-engineer`](agents/data-ai-databases/llm-observability-engineer.md)   | Traces, token and cost metrics, and quality signals for LLM apps  |
+| [`local-llm-engineer`](agents/data-ai-databases/local-llm-engineer.md)                   | Open-weight models on llama.cpp, Ollama, vLLM, or MLX             |
 
 ### 🧰 Developer Experience
 
-| Agent                                                                         | What it does                                         |
-| ----------------------------------------------------------------------------- | ---------------------------------------------------- |
-| [`documentation-writer`](agents/developer-experience/documentation-writer.md) | Clear developer and user documentation               |
-| [`api-documenter`](agents/developer-experience/api-documenter.md)             | Accurate API reference and OpenAPI specs             |
-| [`git-workflow-manager`](agents/developer-experience/git-workflow-manager.md) | Clean Git history and workflow                       |
-| [`dependency-upgrader`](agents/developer-experience/dependency-upgrader.md)   | Safe, staged dependency upgrades                     |
-| [`dx-optimizer`](agents/developer-experience/dx-optimizer.md)                 | Faster builds and a smoother local dev loop          |
-| [`monorepo-manager`](agents/developer-experience/monorepo-manager.md)         | Turborepo / Nx / workspaces with trustworthy caching |
+| Agent                                                                         | What it does                                           |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------ |
+| [`documentation-writer`](agents/developer-experience/documentation-writer.md) | Clear developer and user documentation                 |
+| [`api-documenter`](agents/developer-experience/api-documenter.md)             | Accurate API reference and OpenAPI specs               |
+| [`git-workflow-manager`](agents/developer-experience/git-workflow-manager.md) | Clean Git history and workflow                         |
+| [`dependency-upgrader`](agents/developer-experience/dependency-upgrader.md)   | Safe, staged dependency upgrades                       |
+| [`dx-optimizer`](agents/developer-experience/dx-optimizer.md)                 | Faster builds and a smoother local dev loop            |
+| [`monorepo-manager`](agents/developer-experience/monorepo-manager.md)         | Turborepo / Nx / workspaces with trustworthy caching   |
+| [`agent-skills-author`](agents/developer-experience/agent-skills-author.md)   | Agent skills (SKILL.md) that trigger at the right time |
+| [`context-engineer`](agents/developer-experience/context-engineer.md)         | Short, true GEMINI.md / AGENTS.md context files        |
 
 ### 🎯 Specialized Domains
 
-| Agent                                                                                    | What it does                                          |
-| ---------------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| [`accessibility-auditor`](agents/specialized-domains/accessibility-auditor.md)           | WCAG accessibility audit and fixes                    |
-| [`seo-optimizer`](agents/specialized-domains/seo-optimizer.md)                           | Technical and on-page SEO                             |
-| [`blockchain-developer`](agents/specialized-domains/blockchain-developer.md)             | Smart contracts and on-chain safety                   |
-| [`game-developer`](agents/specialized-domains/game-developer.md)                         | Gameplay systems and real-time performance            |
-| [`embedded-systems-engineer`](agents/specialized-domains/embedded-systems-engineer.md)   | Firmware for resource-constrained devices             |
-| [`stripe-payments-integrator`](agents/specialized-domains/stripe-payments-integrator.md) | Payment flows and webhooks treated as safety-critical |
+| Agent                                                                                    | What it does                                              |
+| ---------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| [`accessibility-auditor`](agents/specialized-domains/accessibility-auditor.md)           | WCAG accessibility audit and fixes                        |
+| [`seo-optimizer`](agents/specialized-domains/seo-optimizer.md)                           | Technical and on-page SEO                                 |
+| [`blockchain-developer`](agents/specialized-domains/blockchain-developer.md)             | Smart contracts and on-chain safety                       |
+| [`game-developer`](agents/specialized-domains/game-developer.md)                         | Gameplay systems and real-time performance                |
+| [`embedded-systems-engineer`](agents/specialized-domains/embedded-systems-engineer.md)   | Firmware for resource-constrained devices                 |
+| [`stripe-payments-integrator`](agents/specialized-domains/stripe-payments-integrator.md) | Payment flows and webhooks treated as safety-critical     |
+| [`ai-governance-reviewer`](agents/specialized-domains/ai-governance-reviewer.md)         | AI feature review against ISO/IEC 42001 and the EU AI Act |
 
 ### 🧭 Product & Orchestration
 
@@ -240,7 +253,7 @@ kind: local
 tools:
   - read_file
   - grep_search
-model: gemini-3-pro-preview
+model: gemini-3.1-pro-preview
 temperature: 0.2
 max_turns: 20
 ---
@@ -279,14 +292,14 @@ model: pro
 You are a defensive security reviewer...
 ```
 
-Antigravity uses `model: pro | flash | inherit` and its own tool names (`view_file`, `grep_search`, `find_by_name`, `write_to_file`, `replace_file_content`, `run_command`, `search_web` and others). It also supports `mainAgent`, `subagent`, `commandExecutionPolicy`, `mcpServers` and `skills`. See the Antigravity subagents docs and the [Gemini CLI subagents docs](https://geminicli.com/docs/core/subagents/) for the full references.
+Antigravity uses `model: pro | flash | flash_lite | inherit` and its own tool names (`view_file`, `grep_search`, `find_by_name`, `write_to_file`, `replace_file_content`, `run_command`, `search_web` and others). It also supports `mainAgent`, `subagent`, `commandExecutionPolicy`, `mcpServers` and `skills`. See the Antigravity subagents docs and the [Gemini CLI subagents docs](https://geminicli.com/docs/core/subagents/) for the full references.
 
 ## ❓ FAQ
 
 **Which should I use, Gemini CLI or Antigravity CLI?**
 Google moved free and Google One users from Gemini CLI to Antigravity CLI in June 2026. Gemini CLI is still maintained for Gemini Code Assist Standard and Enterprise. This collection supports both, so use whichever you have.
 
-**Will 91 subagents slow things down or confuse the router?**
+**Will 104 subagents slow things down or confuse the router?**
 Not noticeably. Until it delegates, the main agent only sees each subagent's name and one-line description, not the full system prompt. If you want a leaner set, install just the categories you use with `--category`.
 
 **Can a subagent change my files?**

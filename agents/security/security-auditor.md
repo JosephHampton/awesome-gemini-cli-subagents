@@ -7,7 +7,7 @@ tools:
   - read_many_files
   - grep_search
   - glob
-model: gemini-3-pro-preview
+model: gemini-3.1-pro-preview
 temperature: 0.2
 max_turns: 20
 ---

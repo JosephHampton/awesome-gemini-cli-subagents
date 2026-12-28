@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented here.
 
+## v1.4.0
+
+- **Model refresh.** `gemini-3-pro-preview` was shut down on 9 March 2026, so every agent pinned to it failed to start in Gemini CLI. Pro-tier agents now use `gemini-3.1-pro-preview` and flash-tier agents use `gemini-3.6-flash`, the replacements Google names on its deprecations page.
+- **Editing tool.** Agents that write code now also declare `replace`, Gemini CLI's tool for editing part of a file, so they no longer rewrite whole files with `write_file` to change one line.
+- **Antigravity build.** `write_file` and `replace` map to their own Antigravity tools, `web_fetch` and `list_directory` are mapped, Gemini 4 names (`carbon`, `neon`, `helium`) and `flash-lite` map to the right tier, and `plugin.json` now carries the full manifest (`$schema`, display name, version, author, licence, links) with a count built from `agents/`.
+- **Validator.** Knows the current Gemini CLI tool list (`ask_user`, `write_todos`, `activate_skill` and others) and drops the retired `save_memory`.
+- 13 new subagents (104 total): `a2a-agent-engineer`, `llm-observability-engineer` and `local-llm-engineer` (data, AI and databases); `agent-skills-author` and `context-engineer` (developer experience); `browser-automation-engineer` and `db-migration-reviewer` (quality and testing); `mcp-security-auditor`, `supply-chain-security-auditor` and `passkeys-webauthn-engineer` (security); `ai-governance-reviewer` (specialized domains); `zig-pro` and `elixir-pro` (language specialists).
+- From contributors: `web-headers-csp-auditor` (#17) and `pdf-redaction-auditor` (#21).
+
 ## v1.3.1
 
 - Documentation refresh: improved SEO metadata, consistent terminology across all docs and templates, normalized whitespace across all source files.
