@@ -7,7 +7,7 @@ tools:
   - grep_search
   - glob
   - run_shell_command
-model: gemini-3-pro-preview
+model: gemini-3.1-pro-preview
 temperature: 0.2
 max_turns: 20
 ---

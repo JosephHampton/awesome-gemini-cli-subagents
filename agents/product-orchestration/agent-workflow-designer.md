@@ -8,7 +8,8 @@ tools:
   - grep_search
   - glob
   - write_file
-model: gemini-3-pro-preview
+  - replace
+model: gemini-3.1-pro-preview
 temperature: 0.35
 max_turns: 20
 ---

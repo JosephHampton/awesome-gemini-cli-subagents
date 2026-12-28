@@ -8,8 +8,9 @@ tools:
   - grep_search
   - glob
   - write_file
+  - replace
   - run_shell_command
-model: gemini-3-flash-preview
+model: gemini-3.6-flash
 temperature: 0.3
 max_turns: 20
 ---
